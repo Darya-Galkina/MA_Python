@@ -25,7 +25,7 @@
 |11.11|Повторение. Векторная семантика. |[Тетрадка](https://github.com/Darya-Galkina/MA_Python/blob/main/10_vector_sem.ipynb)|[ДЗ4.](https://github.com/Darya-Galkina/MA_Python/blob/main/hw4.ipynb) [Данные](https://github.com/Darya-Galkina/MA_Python/blob/main/erdman.txt)|
 |18.11|Векторная семантика: Word2Vec. [Лабораторная работа 4](https://github.com/Darya-Galkina/MA_Python/blob/main/lr4.ipynb)|[Тетрадка](https://github.com/Darya-Galkina/MA_Python/blob/main/10_vector_sem.ipynb)| |
 |25.11|Стилометрия|[Тетрадка.](https://github.com/Darya-Galkina/MA_Python/blob/main/11_stylometry.ipynb) [Данные](https://github.com/Darya-Galkina/MA_Python/blob/main/data_stylo.zip)|[ДЗ5.](https://github.com/Darya-Galkina/MA_Python/blob/main/hw5.ipynb) [Данные](https://github.com/Darya-Galkina/MA_Python/blob/main/iliad.zip)|
-|02.12| |[]()| |
+|02.12|Графы|[Тетрадка.](https://github.com/Darya-Galkina/MA_Python/blob/main/hw5.ipynb) [Данные](https://github.com/Darya-Galkina/MA_Python/blob/main/12_networks.ipynb) [Данные](https://github.com/Darya-Galkina/MA_Python/blob/main/rus000042-pushkin-boris-godunov.tei.xml)| |
 |09.12| |[]()| |
 |16.12|Скрам-игра! Для участия надо посмотреть [лекцию](https://disk.360.yandex.ru/i/nZlAz1RKnFkvVQ)|[]()| |
 |17.12| |[]()| |
